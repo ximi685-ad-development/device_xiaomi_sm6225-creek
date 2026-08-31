@@ -1,3 +1,4 @@
+
 # All blobs below are extracted from sapphire OS2.0.207.0.VNGMIXM
 
 # Alarm
@@ -56,7 +57,7 @@ vendor/lib64/libmdsprpc.so
 # Certifications
 vendor/app/CACertService/CACertService.apk
 vendor/lib64/libcacertclient.so
-vendor/lib64/libcert_parse.wpa_s.so
+system/lib64/libcert_parse.so
 vendor/lib64/vendor.qti.hardware.cacert@1.0.so
 
 # Charger
@@ -163,7 +164,7 @@ vendor/etc/display/advanced_sf_offsets.xml
 vendor/etc/init/init.qti.display_boot.rc
 vendor/etc/init/qdcmss.rc
 vendor/etc/init/vendor.display.color@1.0-service.rc
-vendor/lib64/hw/gralloc.bengal.so
+vendor/lib64/hw/gralloc.default.so
 vendor/lib64/libdisp-aba.so
 vendor/lib64/libdisplayconfig.qti.so
 vendor/lib64/libdisplaydebug.so
@@ -193,6 +194,10 @@ vendor/lib64/vendor.display.color@1.4.so
 vendor/lib64/vendor.display.color@1.5.so
 vendor/lib64/vendor.display.postproc@1.0.so
 vendor/lib64/vendor.qti.hardware.qdutils_disp@1.0.so
+# Creek display stack
+vendor/lib64/libgralloc.qti.so
+vendor/lib64/libgrallocutils.so
+vendor/lib64/libqdMetaData.so
 
 # Displayfeature
 vendor/bin/hw/vendor.xiaomi.hardware.displayfeature@1.0-service
@@ -392,7 +397,7 @@ vendor/etc/init/vendor.qti.media.c2@1.0-service.rc
 vendor/etc/init/vendor.qti.media.c2audio@1.0-service.rc
 vendor/etc/media_khaje_v0/video_system_specs.json
 vendor/etc/vintf/manifest/c2_manifest_vendor_audio.xml
-vendor/etc/vintf/manifest/c2_manifest_vendor_sapphire.xml:vendor/etc/vintf/manifest/c2_manifest_vendor.xml
+vendor/etc/vintf/manifest/c2_manifest_vendor_creek.xml:vendor/etc/vintf/manifest/c2_manifest_vendor.xml
 vendor/lib64/android.hardware.media.c2@1.0.so
 vendor/lib64/libmediautils_vendor.so
 vendor/lib64/libmmosal_vendor.so
@@ -553,7 +558,6 @@ vendor/etc/init/init.qti.qcv.rc
 vendor/bin/qmipriod
 vendor/etc/init/qmipriod.debug.rc
 vendor/etc/init/qmipriod.rc
-vendor/etc/sdr_config.cfg
 vendor/etc/sec_config
 vendor/lib64/libdsutils.so
 vendor/lib64/libidl.so
@@ -631,8 +635,20 @@ vendor/lib64/libsi.so
 vendor/lib64/vendor.qti.hardware.qteeconnector@1.0.so
 
 # Trusted User Interface
-vendor/bin/hw/vendor.qti.hardware.tui_comm@1.0-service-qti
-vendor/etc/init/vendor.qti.hardware.tui_comm@1.0-service-qti.rc
+vendor/bin/hw/vendor.qti.hardware.trustedui@1.0-service-qti
+vendor/etc/init/vendor.qti.hardware.trustedui@1.0-service-qti.rc
+system_ext/lib64/vendor.qti.hardware.trustedui-V1-ndk.so
+system_ext/lib64/vendor.qti.hardware.trustedui@1.0.so
+vendor/bin/TrustedUISampleTest
+vendor/lib64/libTouchInputVM.so
+vendor/lib64/libTrustedInput.so
+vendor/lib64/libTrustedInputTZ.so
+vendor/lib64/libTrustedUI.so
+vendor/lib64/libTrustedUITZ.so
+vendor/lib64/libsi.so
+vendor/lib64/vendor.qti.hardware.trustedui@1.0.so
+vendor/lib64/vendor.qti.hardware.trustedui@1.1.so
+vendor/lib64/vendor.qti.hardware.trustedui@1.2.so
 vendor/lib64/libSecureUILib.so
 vendor/lib64/libloadtrusteduiapp.so
 vendor/lib64/libsecureui.so

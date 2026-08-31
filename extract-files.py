@@ -24,6 +24,7 @@ namespace_imports = [
    'hardware/xiaomi',
    'vendor/qcom/opensource/commonsys-intf/display',
    'vendor/qcom/opensource/dataservices',
+   'hardware/qcom-caf/sm6225/display',
  ]
 
 
